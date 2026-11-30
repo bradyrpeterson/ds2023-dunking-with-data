@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project: raw Kaggle download is ~1.8 GB; only data/processed/ is committed
+data/raw/
+.DS_Store
